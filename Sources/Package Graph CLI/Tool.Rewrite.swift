@@ -69,7 +69,7 @@ extension Tool.Rewrite {
     }
 
     mutating func run() async throws(Command.Error) {
-        guard let organizations = Package.Manifest.Rewrite.organizations(parsing: organizations) else {
+        guard let organizations = Package.Trait.Rewrite.organizations(parsing: organizations) else {
             throw .exit(
                 code: 64,
                 message: "package-graph: --organizations must be a non-empty JSON array of organization names, "
@@ -93,7 +93,7 @@ extension Tool.Rewrite {
             print("not evaluated: \(failure.string)")
         }
         for (directory, evaluation) in loaded.evaluations {
-            let plan = Package.Manifest.Rewrite(
+            let plan = Package.Trait.Rewrite(
                 evaluation: evaluation,
                 mismatches: mismatches,
                 version: required,
