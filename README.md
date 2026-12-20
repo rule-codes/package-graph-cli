@@ -1,6 +1,22 @@
 # package-graph-cli
 
-Use this package when you want the `package-graph` command: the queries of package-graph, run from the command line on a folder of local SwiftPM packages. It is a package of its own, apart from [package-graph](https://github.com/rule-codes/package-graph), so that a consumer of the `Package Graph` libraries does not take the command's dependencies. Build it with `swift build --product package-graph`. Start from `Tool`, whose cases are the subcommands.
+The package-graph command: lists, orders and checks the dependency graph of Swift packages
+
+Class: composition.
+
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Products
+
+- `package-graph` (executable)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
 
 ## Laws
 
