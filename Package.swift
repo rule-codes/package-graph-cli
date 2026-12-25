@@ -22,6 +22,7 @@ let package = Package(
         ),
         .package(url: "https://github.com/rule-codes/command", branch: "main"),
         .package(url: "https://github.com/rule-codes/file-system", branch: "main"),
+        .package(url: "https://github.com/rule-codes/product", branch: "main", traits: ["Macro"]),
     ],
     targets: [
         .executableTarget(
@@ -31,6 +32,7 @@ let package = Package(
                 .product(name: "Package Graph Syntax", package: "package-graph"),
                 .product(name: "Command", package: "command"),
                 .product(name: "File System", package: "file-system"),
+                .product(name: "Product Macro", package: "product"),
             ]
         )
     ],

@@ -2,29 +2,17 @@ internal import Command
 internal import File_System
 internal import Package_Graph
 internal import Package_Graph_Syntax
+import Product_Macro
 
 extension Tool {
 
+    @Memberwise
     struct Rewrite: Command.`Protocol`, Equatable {
-        var root: Swift.String
-        var depth: Swift.Int
-        var version: Swift.String
-        var organizations: Swift.String
-        var write: Swift.Bool
-
-        init(
-            root: Swift.String = "",
-            depth: Swift.Int = 3,
-            version: Swift.String = "0.0.100",
-            organizations: Swift.String = "",
-            write: Swift.Bool = false
-        ) {
-            self.root = root
-            self.depth = depth
-            self.version = version
-            self.organizations = organizations
-            self.write = write
-        }
+        var root: Swift.String = ""
+        var depth: Swift.Int = 3
+        var version: Swift.String = "0.0.100"
+        var organizations: Swift.String = ""
+        var write: Swift.Bool = false
     }
 }
 
